@@ -1,11 +1,24 @@
 <h1 align="center">Hi 👋, I'm Sagnik Dasgupta</h1>
 <h3 align="center">A Unity Game Programmer from India</h3>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Unity+Developer+%7C+C%23;Gameplay+Systems+%7C+Tools;Building+playable+worlds" alt="Unity developer, gameplay systems and tools" /></p>
 
 - 💬 Ask me about **Unity, C# and C++**
 
 - 📫 How to reach me **sagnikdasgupta09062k@gmail.com**
 
+I build gameplay systems and tools in Unity, from portal puzzles to encounter workflows and AI.
 
+## Selected work
+
+**[Impossible Spaces](https://github.com/Sagniksynk/Impossible-Spaces)** — First-person puzzles with portals and impossible rooms.
+
+**[EncounterForge](https://github.com/Sagniksynk/EncounterForge)** — An editor toolkit for designing, validating and playtesting enemy waves.
+
+**[CPF Guard AI](https://github.com/Sagniksynk/CPF-Guard-AI)** — Composite Potential Fields guard AI in Unity 6.
+
+## Focus
+
+**Gameplay & AI:** C#, FSMs, NavMesh AI, ScriptableObjects, object pooling<br>**Unity & tools:** Unity 6, URP, UI Toolkit, Shader Graph, Cinemachine, Git, Blender
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
